@@ -1,0 +1,30 @@
+1. Jujutsu Primer
+2. OpenSSL: Buffer overflow in EVP_EncodeBlock() (CVE-2026-121481, CVSS 9.8)
+3. The Strongest Sokoban Solver
+4. FFmpeg 9.1 'Gauss'
+5. Postgres 19 Repack: Faster, Built-In Table Bloat Cleanup
+6. "I can tell you wrote this yourself"
+7. Claude solves two open problems in the physics of black holes
+8. PostgreSQL 19
+9. Vint Cerf on why TCP/IP was never patented
+10. Garage Door Spam
+11. Bit Shifting in Basic
+12. How to CAD Almost Anything
+13. Synology Security Advisory
+14. Weight-Space Programming builds neural networks like a 1990s researcher
+15. Frankenstein PBC – Animation, bestowed upon lifeless matter
+16. Pete warden on local AI, open models, voice interfaces, the future of hardware
+17. Anthropic’s Nasdaq debut
+18. The 98% Slot Machine: How Paid Advertising Became an Extraction Tax
+19. Launch HN: Onlook (YC W25) – An open-source developer tool for designers
+20. Someone reported java4shell bug in September 2026
+21. What Comes After AGI?
+22. ChatGPT for SNES
+23. Pancreatic cancer halted by virus injection in three patients
+24. Automatic Checking of Compiler Correctness with E-Graphs
+25. µ-Wire – USB on an ATtiny 10
+26. Show HN: Cornhole News – A Hacker News inspired site for news across the Midwest
+27. Should governments slow frontier AI? Jacob Coxon and Robin Hanson debate [video]
+28. Making 8-page foldable zines from a single A4 sheet in the browser
+29. RegExr: Temporarily Offline
+30. UK government forced to admit it issued Apple a secret encryption order
